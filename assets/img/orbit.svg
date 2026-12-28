@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1000 600" fill="none">
+ <defs>
+  <linearGradient id="cell" x2=".85" y2="1"><stop stop-color="#357eee"/><stop offset=".45" stop-color="#163b86"/><stop offset="1" stop-color="#071435"/></linearGradient>
+  <linearGradient id="metal" x2=".12" y2="1"><stop stop-color="#fffffa"/><stop offset=".24" stop-color="#afdfff"/><stop offset=".55" stop-color="#558ec2"/><stop offset="1" stop-color="#132e54"/></linearGradient>
+  <linearGradient id="gold" x2="1" y2=".3"><stop stop-color="#ffeec2"/><stop offset=".3" stop-color="#d39247"/><stop offset=".58" stop-color="#ffdb86"/><stop offset=".8" stop-color="#89582f"/><stop offset="1" stop-color="#f1c884"/></linearGradient>
+  <pattern id="solar" width="9" height="7" patternUnits="userSpaceOnUse"><path d="M9 0H0V7" stroke="#8bd6ff" stroke-width=".85"/></pattern>
+  <g id="panel">
+   <path fill="url(#cell)" stroke="#98ceff" d="M0 0h36v42H0z"/><path fill="url(#solar)" d="M0 0h36v42H0z"/>
+   <path stroke="#fff" stroke-opacity=".55" stroke-width=".6" d="M0 21h36M18 0v42"/><path stroke="#4e7097" stroke-width="1.5" d="M0 43h36"/>
+  </g>
+  <g id="wing"><path stroke="url(#metal)" stroke-width="5" d="M-22 21H85"/><use xlink:href="#panel"/><use xlink:href="#panel" x="38"/><use xlink:href="#panel" x="76"/></g>
+  <radialGradient id="star"><stop stop-color="white"/><stop offset=".12" stop-color="#96fcff"/><stop offset=".45" stop-color="#22cfff" stop-opacity=".45"/><stop offset="1" stop-color="#007aff" stop-opacity="0"/></radialGradient>
+  <linearGradient id="rays" x1=".5" x2=".5" y1="0" y2="1"><stop stop-color="#a1faff" stop-opacity=".92"/><stop offset=".35" stop-color="#26c9ff" stop-opacity=".24"/><stop offset="1" stop-color="#007bff" stop-opacity=".08"/></linearGradient>
+ </defs>
+ <path d="M-20 455Q440 46 1100 80" stroke="#5caefa" stroke-opacity=".56" stroke-dasharray="5 8"/>
+ <path d="M220 405Q600 100 1030 30" stroke="#287ade" stroke-opacity=".29"/>
+ <g transform="translate(634 155) rotate(28)">
+  <path d="M0 0L-136 245Q-70 282 142 261Z" fill="url(#rays)"/>
+  <path d="M0 0L-136 245M0 0L142 261" stroke="#6fecff" stroke-width="1.1" opacity=".8"/>
+  <path d="M-107 245L0 0L99 265M-71 255L0 0L50 264M-12 263L0 0L-51 260" stroke="#8bedff" opacity=".48" stroke-width=".65"/>
+ </g>
+ <g transform="translate(650 121) rotate(24) scale(.85)">
+  <g transform="skewX(-21)">
+   <use xlink:href="#wing" x="43" y="-21"/>
+   <use xlink:href="#wing" x="-155" y="-21"/>
+  </g>
+  <path d="M-12-19l-4-30m4 22l9-15m22 26l8-23" stroke="#a4d0ff" stroke-width="1.5"/>
+  <path d="M-33-13l17-16h52L20-13Z" fill="url(#metal)" stroke="white"/>
+  <path d="M21-13l15-16V9L21 26Z" fill="#1d4265" stroke="#699dd2"/>
+  <path d="M-33-13h54v39h-54z" fill="url(#gold)" stroke="#e7e9e6"/>
+  <path d="M-22-13H9V26h-31z" fill="url(#metal)" stroke="#fff"/><path d="M-19-8H6V18h-25z" fill="#264671" stroke="#abdafa"/>
+  <path d="M-15-6v21m4-21v21m4-21v21m4-21v21m4-21v21" stroke="#6596bc"/>
+  <path d="M-33 0h11M9 0h12m-54 13h11m31 0h12" stroke="#7f5936"/>
+  <path d="M-13 26V33H8V26" fill="#4d76a2" stroke="#abdafa"/>
+  <path d="M-29 41Q-19 20 23 34Q19 47-29 41" fill="url(#metal)" stroke="#cdf0ff"/>
+  <ellipse cx="-3" cy="38" rx="26" ry="5" transform="rotate(-7 -3 38)" fill="#123064" stroke="#8bdeff"/>
+  <path d="M-25 40L0 49 19 35M-3 36L0 49" stroke="#bceaff"/>
+  <circle cy="46" r="26" fill="url(#star)"/><circle cy="46" r="3" fill="#fff"/>
+  <circle cx="-33" cy="-13" r="12" fill="url(#star)"/>
+ </g>
+</svg>
