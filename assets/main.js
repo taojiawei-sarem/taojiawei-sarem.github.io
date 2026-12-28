@@ -82,7 +82,7 @@ legacyAnchor();
 // Decorative signal plots, independent of experimental data.
 function plot(canvas,i) {
   const c = canvas.getContext('2d');
-  const color = ['#23caff','#9674ff','#46edc0','#ffad5f','#6daaff','#b088ff','#4dd6ef','#56b3ff','#7aeabc'][i];
+  const color = ['#23caff','#9674ff','#46edc0','#ffad5f','#6daaff','#b088ff','#4dd6ef','#56b3ff','#7aeabc','#e699ff'][i];
   const grad = c.createLinearGradient(0,0,420,310);
   grad.addColorStop(0,color+'44');grad.addColorStop(1,'#070f23');
   c.fillStyle=grad;c.fillRect(0,0,460,310);
@@ -106,6 +106,7 @@ function plot(canvas,i) {
           v+= (n*2+16)*sin(t*PI+.35*sin(k*.06));break;
         case 2: case 6: v+=k*4+55*sin(t*2+k*.08)*cos(t*2.7+i+k*.1);break;
         case 3: case 7: v+=k*3.5 + 74*sin(r*.049+i)*exp(-r*.006);break;
+        case 9: v+=k*3.25+70*cos(3*t+k*.08)*exp(-t*t*.24)+22*sin(7*t+k*.21);break;
         case 4: case 8: v+=k*3+65*sin(t*3.6+i+k*.12)*exp(-t*t*.45);break;
       }
       c.lineTo(u,v);
@@ -114,4 +115,7 @@ function plot(canvas,i) {
     c.stroke();
   }
 }
-$$('.cover canvas').forEach(plot);
+$$('.cover canvas').forEach((canvas, i) => {
+  const design = canvas.closest('.cover').className.match(/\bc(\d+)\b/);
+  plot(canvas, design ? Number(design[1]) : i % 10);
+});

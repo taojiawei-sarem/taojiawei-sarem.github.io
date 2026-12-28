@@ -13,7 +13,7 @@ button,a,summary{color:inherit;font:inherit;cursor:pointer;transition:background
 a{text-decoration:none}
 button{padding:0;background:none;border:0}
 button:focus-visible,summary:focus-visible,a:focus-visible{outline:2px solid #008fff;outline-offset:4px}
-a:hover,button:hover,summary:hover,.edu a{color:var(--cyan)}
+a:hover,button:hover,summary:hover{color:var(--cyan)}
 :lang(en).zh,html:not([lang=en]) .en,#menu,.light #theme svg:first-child,html:not(.light) #theme svg:last-child,.paused #motion svg:first-child,html:not(.paused) #motion svg:last-child{display:none}
 .icon{width:1.22em;height:1.22em;fill:none;stroke:currentColor;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round;flex:none;vertical-align:middle}
 .wrap{width:min(1160px,87%);margin-inline:auto}
@@ -94,8 +94,8 @@ h2 small{font-size:15px;color:var(--sub);letter-spacing:.025em;font-weight:600;p
 .meta{gap:12px;font-size:13px;color:var(--sub);font-weight:600}
 .meta strong{color:var(--cyan);letter-spacing:.055em;font-size:14px;font-weight:800}
 .meta .doi{margin-left:auto}
-.doi,.notes a{display:inline-flex;align-items:center;gap:4px;font-size:14px;color:var(--cyan);font-weight:700}
-.doi:hover,.notes a:hover,.edu a:hover{text-decoration:underline}
+.doi{display:inline-flex;align-items:center;gap:4px;font-size:14px;color:var(--cyan);font-weight:700}
+.doi:hover{text-decoration:underline}
 .status{font-size:12px;color:#46dcb7;display:flex;align-items:center;gap:6px}
 .light .status{color:#077254}
 .status:before{content:"";width:6px;height:6px;background:currentColor;border-radius:50%}
@@ -108,11 +108,8 @@ h3{font-size:19px;line-height:1.43;margin:7px 0;font-weight:750;letter-spacing:-
 .metrics{gap:7px;margin-top:12px;width:fit-content;font-size:12px;font-weight:650;flex-wrap:wrap}
 .metrics>span{padding:2px 9px;border:1px solid var(--line);border-radius:5px;color:var(--body)}
 .metrics>span:first-child{color:var(--cyan);background:var(--pill)}
-a.metrics:hover>span{border-color:var(--cyan)}
 details{color:var(--sub);font-size:14px}
 summary{width:fit-content;padding:16px 0}
-.notes p{line-height:1.9;font-size:14px;margin-bottom:7px}
-.notes a{margin-right:23px}
 .grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
 .project{padding:28px;align-items:flex-start;gap:23px}
 .project>.icon{font-size:32px;color:var(--cyan);stroke-width:1.3}
