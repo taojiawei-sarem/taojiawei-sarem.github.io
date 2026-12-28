@@ -116,7 +116,8 @@ summary{width:fit-content;padding:16px 0}
 .project h3,.edu h3{margin-top:0}
 .edu,.patent,.award{padding:25px 0;border-top:1px solid var(--line);gap:24px}
 .patent,.edu{justify-content:space-between}
-.patent .doi,.edu time{white-space:nowrap}
+.patent-number,.edu time{white-space:nowrap}
+.patent-number{color:var(--body);font-size:14px;font-weight:700}
 .edu img{width:62px}
 .edu time,.award time{color:var(--sub);font-weight:600;font-size:14px;flex:none}
 .edu time{margin-left:auto}
